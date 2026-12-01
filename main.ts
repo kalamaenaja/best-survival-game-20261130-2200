@@ -4,6 +4,8 @@
 // the game folder and the screenshots folder that sit next to this file,
 // mirrors them into the grading output directory, and then asks the vendored
 // make.fun library to describe everything it finds there as a dossier.
+// The dossier is written only after both folders are mirrored, so it can
+// only describe what was actually handed in.
 //
 // Run it by hand while developing like this:
 //
